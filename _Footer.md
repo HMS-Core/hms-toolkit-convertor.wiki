@@ -1,5 +1,3 @@
-# Roadmap
-
 **Our next plan：**
 
 1. The tool supports Chinese GUIs.
